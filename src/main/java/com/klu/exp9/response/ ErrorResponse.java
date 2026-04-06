@@ -1,0 +1,2 @@
+// This file had an accidental leading-space in its filename and is intentionally left empty to avoid duplicate class definitions.
+// Delete this file from the filesystem or keep it as-is; it contains no Java types.
